@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <circle cx="100" cy="50" r="30" fill="#3b82f6" opacity="0.3"/>
+  <rect x="250" y="100" width="80" height="80" fill="#00c758" opacity="0.3" transform="rotate(15 290 140)"/>
+  <circle cx="350" cy="200" r="20" fill="#f6339a" opacity="0.3"/>
+  <polygon points="50,200 80,150 110,200" fill="#edb200" opacity="0.3"/>
+  <circle cx="150" cy="250" r="15" fill="#fe6e00" opacity="0.3"/>
+</svg>
