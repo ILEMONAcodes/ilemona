@@ -54,24 +54,36 @@ export function Footer() {
 
   return (
     <footer className="container-custom w-full">
-        <div className="flex flex-col items-center gap-3 pb-20 pt-10 sm:pb-10">
-          <motion.p
-            className="footer-copyright"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-          >
-            © {romanYear} {profile.name} · All rights reserved
-          </motion.p>
+      <motion.div
+        className="flex flex-col items-center gap-3 pb-20 pt-10 sm:pb-10"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "-100px" }}
+        transition={{ duration: 0.8, ease: "easeOut" }}
+      >
+        <motion.p
+          className="footer-copyright"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.1 }}
+        >
+          © {romanYear} {profile.name} · All rights reserved
+        </motion.p>
 
-          <motion.div
-            className="footer-social"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-          >
-            {socialLinks.map((link) => (
+        <motion.div
+          className="footer-social"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2 }}
+        >
+          {socialLinks.map((link, index) => (
+            <motion.span
+              key={link.label}
+              initial={{ opacity: 0, scale: 0.8, y: 10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ delay: 0.2 + index * 0.08 }}
+            >
               <Link
-                key={link.label}
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -80,9 +92,10 @@ export function Footer() {
               >
                 {link.icon}
               </Link>
-            ))}
-          </motion.div>
-        </div>
+            </motion.span>
+          ))}
+        </motion.div>
+      </motion.div>
     </footer>
   );
 }
