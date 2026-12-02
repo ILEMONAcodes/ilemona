@@ -50,6 +50,7 @@ Proof strip: 3 to 4 stats (e.g. total projects, live projects, years building, s
 What I Build: the 2 to 4 domains I work in, one short block each.
 Projects: grouped by domain, each with a status badge (Live, In Progress, Archived), stack tags, and links (live, repo, case study).
 Skills and Stack: grouped by category, no fake percentage bars.
+Community Building: tech and Web3 community work with inline videos from X and TikTok. Videos start muted when visible and offer native playback controls.
 Experience: timeline (see Reference A format).
 Writing / Notes (optional, only if I have content).
 Contact: CTA block plus social links.
@@ -190,9 +191,11 @@ GitHub: TODO
 X / Twitter: https://x.com/ilemona_bgi
 LinkedIn: https://www.linkedin.com/in/ilemona-samuel-243572223/
 Instagram: https://www.instagram.com/ilemona_codes/
+Community post on X: https://x.com/ILEMONA_BGI/status/2006035819325259794
+Community video on TikTok: https://www.tiktok.com/@ilemona_ai/video/7566327985511468309
 Email: solomonilemonasamuel@gmal.com
 WhatsApp: https://wa.me/2348145935403
-Resume PDF: TODO
+Resume PDF: /public/resume.pdf
 6. Project Structure
 /app
   page.tsx                 # Home (all sections)

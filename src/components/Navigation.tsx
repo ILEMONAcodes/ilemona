@@ -7,7 +7,7 @@ export function Navigation() {
   const navLinks = [
     { href: profile.links.twitter, label: "Twitter", icon: "twitter", external: true },
     { href: profile.links.github, label: "Github", icon: "github", external: true },
-    { href: profile.links.resume, label: "Resume", icon: "resume", external: true, download: true },
+    { href: profile.links.resume, label: "Download résumé (PDF)", icon: "resume", download: "Solomon_Ilemona_Samuel_Resume.pdf" },
   ];
 
   return (
@@ -33,7 +33,7 @@ export function Navigation() {
           </div>
           <div className="flex items-center">
             {navLinks.map((link) => (
-              <Link
+              <a
                 key={link.label}
                 href={link.href}
                 target={link.external ? "_blank" : undefined}
@@ -63,7 +63,7 @@ export function Navigation() {
                   </svg>
                 )}
                 <span className="nav-tooltip">{link.label}</span>
-              </Link>
+              </a>
             ))}
             <div className="h-5 w-[1px] bg-zinc-200 md:mx-2 dark:bg-zinc-800" />
           </div>

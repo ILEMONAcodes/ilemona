@@ -19,6 +19,7 @@ dist
 .DS_Store
 *.pem
 /Samuel_Ilemona_AI_Fellow_CV.pdf
+/Solomon_Ilemona_Samuel_Resume.pdf
 
 # debug
 npm-debug.log*

@@ -6,6 +6,7 @@ import { featuredProjects, Projects } from "@/components/Projects";
 import { ProjectGallery } from "@/components/ProjectGallery";
 import { Experience } from "@/components/Experience";
 import { Skills } from "@/components/Skills";
+import { Community } from "@/components/Community";
 import { CTA } from "@/components/CTA";
 import { Footer } from "@/components/Footer";
 
@@ -26,6 +27,7 @@ export default function Home() {
         <WhatIBuild />
         <Projects />
         <Skills />
+        <Community />
         <Experience />
         <CTA />
       </main>

@@ -5,6 +5,27 @@ export const profile = {
   tagline: "I build backend systems, full-stack web applications, and applied AI tools. From requirements through deployment.",
   location: "Nigeria",
   photo: "/profile.jpg",
+  community: {
+    introduction: "I organize tech and Web3 events, support developers, and help newcomers get started. Through community initiatives, education, and outreach, I’ve helped onboard approximately 1,500 people into Web3.",
+    videos: [
+      {
+        title: "Sui Nigeria in Kwara",
+        platform: "X",
+        original: "https://x.com/ILEMONA_BGI/status/2006035819325259794",
+        mediaPath: "/community/sui-nigeria-kwara",
+        width: 640,
+        height: 360,
+      },
+      {
+        title: "Community on TikTok",
+        platform: "TikTok",
+        original: "https://www.tiktok.com/@ilemona_ai/video/7566327985511468309",
+        mediaPath: "/community/community-tiktok",
+        width: 640,
+        height: 360,
+      },
+    ],
+  },
   about: [
     "I'm a Software Developer with experience building backend systems, full-stack applications, AI-powered solutions, and Web3 products. I enjoy turning ideas and technical requirements into scalable, functional products, taking projects from system design and architecture through development, testing, and deployment.",
     "My technical experience spans backend engineering, API and database design, payment integrations (including Paystack), computer vision and object detection (YOLO), LLM-powered applications, Retrieval-Augmented Generation (RAG), voice assistants, and blockchain development.",
@@ -36,6 +57,6 @@ export const profile = {
     instagram: "https://www.instagram.com/ilemona_codes/",
     email: "solomonilemonasamuel@gmal.com",
     whatsapp: "https://wa.me/2348145935403",
-    resume: "https://solomonilemona.dev/resume.pdf"
+    resume: "/resume.pdf"
   }
 };
