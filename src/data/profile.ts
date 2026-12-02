@@ -5,6 +5,7 @@ export const profile = {
   tagline: "I build backend systems, full-stack web applications, and applied AI tools. From requirements through deployment.",
   location: "Nigeria",
   photo: "/profile.jpg",
+  illustratedPhoto: "/profile-illustration.jpg",
   community: {
     introduction: "I organize tech and Web3 events, support developers, and help newcomers get started. Through community initiatives, education, and outreach, I’ve helped onboard approximately 1,500 people into Web3.",
     videos: [

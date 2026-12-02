@@ -24,6 +24,14 @@ export const metadata: Metadata = {
   creator: "Solomon Ilemona Samuel",
   publisher: "Solomon Ilemona Samuel",
   robots: "index, follow",
+  manifest: "/manifest.json",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -66,12 +74,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`dark ${plusJakartaSans.variable} ${jetbrainsMono.variable}`}>
-      <head>
-        <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" />
-        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.svg" type="image/svg+xml" />
-        <link rel="manifest" href="/manifest.json" />
-      </head>
       <body className="min-h-screen font-sans antialiased">
         {children}
         <WhatsAppLink floating />

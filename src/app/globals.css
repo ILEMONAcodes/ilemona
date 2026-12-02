@@ -254,7 +254,17 @@
     @apply pointer-events-none absolute left-1/2 top-full mt-3 -translate-x-1/2 rounded-md bg-foreground px-3 py-1 text-sm text-background opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100;
   }
 
-  /* Hero text styles - exact from reference */
+  .hero-portrait {
+    @apply relative aspect-square w-20 md:w-[100px];
+  }
+  .hero-portrait-rotor {
+    @apply absolute inset-0 overflow-hidden rounded-full;
+  }
+  .hero-portrait-face {
+    @apply absolute inset-0 size-full object-cover;
+  }
+
+  /* Hero text styles */
   .hero-name {
     @apply mb-2 text-[32px] font-bold leading-[1.12] tracking-[-0.045em] text-foreground md:text-[44px];
   }

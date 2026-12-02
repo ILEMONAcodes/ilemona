@@ -34,6 +34,7 @@ export interface Profile {
   tagline: string;
   location: string;
   photo: string;
+  illustratedPhoto: string;
   about: string[];
   domains: {
     title: string;

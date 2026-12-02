@@ -70,6 +70,7 @@ Headline role(s): Software Developer, Backend Developer, Full-Stack Developer, A
 Motto / tagline: I build backend systems, full-stack web applications, and applied AI tools. From requirements through deployment.
 Location: TODO
 Profile photo path: /public/profile.jpg
+Illustrated avatar and site icon source: /public/profile-illustration.jpg
 About Me
 
 I'm a Software Developer with experience building backend systems, full-stack applications, AI-powered solutions, and Web3 products. I enjoy turning ideas and technical requirements into scalable, functional products, taking projects from system design and architecture through development, testing, and deployment.
