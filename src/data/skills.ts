@@ -9,7 +9,7 @@ export const skills = [
       "JWT Authentication",
       "REST API Design",
       "Background Workers",
-      "Paystack Integration",
+      "Payment Gateway Integration",
       "Webhook Verification",
       "Docker"
     ]

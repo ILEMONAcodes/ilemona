@@ -29,7 +29,7 @@ export const profile = {
   },
   about: [
     "I'm a Software Developer with experience building backend systems, full-stack applications, AI-powered solutions, and Web3 products. I enjoy turning ideas and technical requirements into scalable, functional products, taking projects from system design and architecture through development, testing, and deployment.",
-    "My technical experience spans backend engineering, API and database design, payment integrations (including Paystack), computer vision and object detection (YOLO), LLM-powered applications, Retrieval-Augmented Generation (RAG), voice assistants, and blockchain development.",
+    "My technical experience spans backend engineering, API and database design, payment gateway integrations, computer vision and object detection (YOLO), LLM-powered applications, Retrieval-Augmented Generation (RAG), voice assistants, and blockchain development.",
     "Beyond engineering, I'm actively involved in growing the Web3 ecosystem. I've organized and hosted Web3 community events, supported developer and ecosystem engagement, and helped onboard approximately 1,500 people into Web3 through community initiatives, education, and outreach.",
     "I bring together software engineering, problem-solving, and community building, with a strong interest in developing impactful technology, contributing to innovative engineering teams, and building solutions at the intersection of backend infrastructure, AI, and blockchain.",
   ],
